@@ -1,0 +1,12 @@
+# Verilog simulation output
+*.vcd
+sim/motor_fsm_tb
+
+# GTKWave session files
+*.gtkw
+
+# Editor/OS files
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
